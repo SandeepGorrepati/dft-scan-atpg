@@ -1,0 +1,3 @@
+FUNCTIONAL  a=10 b=01 op=11 -> y=11 cout=0
+SCAN-CHAIN  shifted_in=101  shifted_out=101
+SCAN TEST: PASS (chain integrity OK)

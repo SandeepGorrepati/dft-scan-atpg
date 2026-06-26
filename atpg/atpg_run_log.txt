@@ -1,0 +1,19 @@
+=== Stuck-at ATPG / Fault Simulation — alu_core ===
+Primary inputs : ['a0', 'a1', 'b0', 'b1', 'op0', 'op1']
+Primary outputs: ['y0', 'y1', 'cout']
+Total stuck-at faults : 80  (nets=40 x2)
+Redundant/untestable  : 0  
+Test patterns generated: 9
+  patterns (a0a1b0b1op0op1):
+    101111
+    011011
+    110100
+    001110
+    001101
+    101000
+    000001
+    000010
+    010111
+Fault coverage (of testable): 80/80 = 100.0%
+Test coverage (of all):       80/80 = 100.0%
+RESULT: 100% testable stuck-at coverage achieved.
