@@ -5,14 +5,14 @@ with a **full-scan chain**, plus a from-scratch **stuck-at ATPG + fault simulato
 that generates a compact test set and reports **100% testable fault coverage**.
 
 ## Results (reproducible)
-- **Scan chain:** shift-in `101` → shift-out `101` — chain integrity **PASS** (`tb/scan_run_log.txt`).
+- **Scan chain:** 64 functional captures and all eight 3-bit scan patterns checked. A stuck-low scan output triggers a fatal mismatch. The archived scan log covers only the earlier single pattern.
 - **ATPG:** 80 stuck-at faults, **0 redundant**, **9 test patterns**, **100% fault coverage** (`atpg/atpg_run_log.txt`).
 
 ## What it demonstrates (DFT/ATPG concepts, hands-on)
 - **Full-scan insertion:** the 3 state flops are reconfigured as a scan chain (`scan_en`, `scan_in`, `scan_out`) so sequential logic becomes combinationally testable — exactly how DFT makes a design observable/controllable.
 - **Stuck-at fault model:** every net gets stuck-at-0 and stuck-at-1 faults.
 - **ATPG:** greedy automatic test-pattern generation with **fault dropping**, plus **redundant-fault identification** (untestable faults).
-- **Fault simulation & coverage closure:** reports fault coverage and the minimal pattern set.
+- **Fault simulation & coverage closure:** reports fault coverage and a greedy pattern set for the Python gate model only.
 
 ## Files
 ```
